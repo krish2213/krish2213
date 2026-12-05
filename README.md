@@ -16,6 +16,6 @@
   <img src="assets/section-stack.svg" width="320" alt="Stack">
 </p>
 <p align="center">
-  <img src="assets/tools-ai.svg" width="318" alt="AI & Agents: LangGraph, CrewAI, AutoGen, MCP, Gemini"><br><br>
+  <img src="assets/tools-ai-agents.svg" width="380" alt="AI & Agents: LangGraph, CrewAI, AutoGen, MCP, Gemini, ChromaDB"><br><br>
   <img src="assets/tools-eng.svg" width="442" alt="Engineering: Python, JavaScript, React, Node.js, FastAPI, PostgreSQL, Grafana">
 </p>
