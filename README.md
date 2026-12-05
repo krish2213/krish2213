@@ -1,35 +1,29 @@
-# Hi, I’m Krishnapriya 👋  
-# 🌐 Socials & Profiles:
-<p align="left">
-  <a href="https://www.linkedin.com/in/krishnapriya-k-68a7b5254/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Krishnapriya_K" height="30" width="40" />
-  </a>
-  <a href="https://www.hackerrank.com/krishshree2209" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="krishshree2209" height="30" width="40" />
-  </a>
-  <a href="https://www.leetcode.com/krish2213" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="krish2213" height="30" width="40" />
-  </a>
-  <a href="https://auth.geeksforgeeks.org/user/krishshrtyam" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="krishshrtyam" height="30" width="40" />
-  </a>
+<h1>Hi, I'm Krishnapriya</h1>
+
+<p>
+  <b>Product Management · AI-driven products · Software Engineer</b><br>
+  Software engineer with a product focus: zero-to-one product ownership and AI-driven products.
 </p>
 
+> Find the real constraint, build the smallest thing that tests it, and let usage decide what comes next.
 
-
-# 💻 Tech Stack:
-<p align="left">
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" height="30" width="40" />
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" height="30" width="40" />
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" height="30" width="40" />
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" height="30" width="40" />
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" height="30" width="40" />
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" height="30" width="40" />
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" height="30" width="40" />
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" height="30" width="40" />
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" height="30" width="40" />
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" height="30" width="40" />
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" height="30" width="40" />
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" height="30" width="40" />
+<p>
+  <a href="https://www.linkedin.com/in/krishnapriya-k-68a7b5254/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.hackerrank.com/krishshree2209"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
+  <a href="https://www.leetcode.com/krish2213"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+  <a href="https://auth.geeksforgeeks.org/user/krishshrtyam"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"></a>
 </p>
 
+---
+
+### About me
+
+- Drawn to the product side of a problem: what to build, for whom, and how we'll know it worked
+- I've worked in agile teams that ship AI-driven software, so I write requirements specific enough to build and tied to an outcome someone can measure
+- Google Cloud Certified: **Generative AI Leader**
+
+### Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,py,c,cpp,js,html,css,mysql,azure,figma,git,github&perline=12" alt="Java, Python, C, C++, JavaScript, HTML, CSS, MySQL, Azure, Figma, Git, GitHub">
+</p>
