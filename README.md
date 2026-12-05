@@ -8,10 +8,10 @@
 > Find the real constraint, build the smallest thing that tests it, and let usage decide what comes next.
 
 <p>
-  <a href="https://www.linkedin.com/in/krishnapriya-k-68a7b5254/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.hackerrank.com/krishshree2209"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
-  <a href="https://www.leetcode.com/krish2213"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-  <a href="https://auth.geeksforgeeks.org/user/krishshrtyam"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"></a>
+  <a href="https://www.linkedin.com/in/krishnapriya-k-68a7b5254/"><img src="assets/link-linkedin.svg" width="216" height="72" alt="LinkedIn: Krishnapriya K"></a>
+  <a href="https://www.hackerrank.com/krishshree2209"><img src="assets/link-hackerrank.svg" width="216" height="72" alt="HackerRank: krishshree2209"></a>
+  <a href="https://www.leetcode.com/krish2213"><img src="assets/link-leetcode.svg" width="216" height="72" alt="LeetCode: krish2213"></a>
+  <a href="https://auth.geeksforgeeks.org/user/krishshrtyam"><img src="assets/link-geeksforgeeks.svg" width="216" height="72" alt="GeeksforGeeks: krishshrtyam"></a>
 </p>
 
 ---
