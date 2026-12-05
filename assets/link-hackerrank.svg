@@ -1,44 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="216" height="72" viewBox="0 0 216 72" role="img" aria-label="HackerRank: krishshree2209">
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="84" viewBox="0 0 380 84" role="img" aria-label="HackerRank: krishshree2209">
 <title>HackerRank: krishshree2209</title>
 <style>
   text { font-family: Poppins, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+  .bg { fill: #f5f4f0; }
   .frame { fill: #fff; stroke: rgba(26,25,22,.14); }
-  .label { fill: #1a1916; font-size: 14px; font-weight: 600; }
-  .handle { fill: #75726a; font-size: 11px; }
-  .abox { fill: #fff; stroke: rgba(26,25,22,.22); }
-  .arrow { stroke: #1a1916; }
-  .sel, .abox-on, .cursor { opacity: 0; animation: on 8s 2.0s infinite both; }
-  .sel rect { fill: #fff; stroke: #f05a24; stroke-width: 1.5; }
-  .cursor { animation-name: on, glide; }
-  @keyframes on { 0%, 1% { opacity: 0; } 4%, 23% { opacity: 1; } 26%, 100% { opacity: 0; } }
-  @keyframes glide { 0% { transform: translate(-26px, 14px); } 10%, 100% { transform: translate(0, 0); } }
+  .ink { fill: #1a1916; }
+  .soft { fill: #55534d; }
+  .faint { fill: #75726a; }
+  .tile { fill: #fff; stroke: rgba(26,25,22,.12); }
+  .dot { fill: rgba(26,25,22,.14); }
+  .chip { fill: #ecebe5; }
+  .stroke-ink { stroke: #1a1916; }
+  .sel-fill { fill: #fff; }
+  .note { fill: #fff1a8; }
+  .note-ink { fill: #4a4220; }
   @media (prefers-color-scheme: dark) {
+    .bg { fill: #0d1117; }
     .frame { fill: #161b22; stroke: #30363d; }
-    .label { fill: #e6edf3; }
-    .handle { fill: #8d96a0; }
-    .abox { fill: #161b22; stroke: #3d444d; }
-    .arrow { stroke: #e6edf3; }
-    .sel rect { fill: #161b22; }
-    .abox-fill { fill: #f05a24; }
+    .ink { fill: #e6edf3; }
+    .soft { fill: #b7bdc6; }
+    .faint { fill: #8d96a0; }
+    .tile { fill: #f6f8fa; stroke: #30363d; }
+    .dot { fill: #30363d; }
+    .chip { fill: #21262d; }
+    .stroke-ink { stroke: #e6edf3; }
+    .sel-fill { fill: #161b22; }
+    .note { fill: #3b3415; }
+    .note-ink { fill: #f3e7a6; }
   }
-  @media (prefers-reduced-motion: reduce) {
-    .sel, .abox-on, .cursor { animation: none; opacity: 0; }
-  }
+
+  .sel, .on, .cur { opacity: 0; animation: on 8s 2.0s infinite both; }
+  .cur { animation-name: on, glide; }
+  .on-fill { fill: #1a1916; }
+  @keyframes on { 0%, 1% { opacity: 0; } 4%, 23% { opacity: 1; } 26%, 100% { opacity: 0; } }
+  @keyframes glide { 0% { transform: translate(-34px, 16px); } 10%, 100% { transform: translate(0, 0); } }
+  @media (prefers-color-scheme: dark) { .on-fill { fill: #f05a24; } }
+  @media (prefers-reduced-motion: reduce) { .sel, .on, .cur { animation: none; opacity: 0; } }
 </style>
-<rect class="frame" x="8.5" y="8.5" width="199" height="51" rx="8"/>
-<g class="sel">
-  <rect x="8" y="8" width="200" height="52" rx="8" style="fill:none"/>
-  <rect x="4.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="204.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="4.5" y="56.5" width="7" height="7" rx="1.5"/><rect x="204.5" y="56.5" width="7" height="7" rx="1.5"/>
-</g>
-<rect x="20" y="20" width="28" height="28" rx="7" fill="#1BA94C"/>
-<text x="34" y="34" text-anchor="middle" dominant-baseline="central" fill="#fff" font-size="11" font-weight="700" style="letter-spacing:-.02em">H</text>
-<text class="label" x="58" y="32">HackerRank</text>
-<text class="handle" x="58" y="48">krishshree2209</text>
-<rect class="abox" x="168.5" y="20.5" width="27" height="27" rx="6"/>
-<g class="abox-on"><rect x="168" y="20" width="28" height="28" rx="6" fill="#1a1916" class="abox-fill"/></g>
-<path class="arrow" d="M178 38 L186 30 M180 30 H186 V36" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<g class="abox-on"><path d="M178 38 L186 30 M180 30 H186 V36" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
-<g class="cursor"><g transform="translate(187 39)">
-  <path d="M0 0 L0 13 L3.6 9.6 L6.2 15 L8.4 14 L5.9 8.7 L10.6 8.4 Z" fill="#f05a24" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>
-</g></g>
+<rect class="frame" x="8.5" y="8.5" width="363" height="67" rx="10"/>
+<g class="sel"><rect x="8" y="8" width="364" height="68" rx="10" fill="none" stroke="#f05a24" stroke-width="1.5"/><rect class="sel-fill" x="4.5" y="4.5" width="7" height="7" rx="1.5" stroke="#f05a24" stroke-width="1.5"/><rect class="sel-fill" x="368.5" y="4.5" width="7" height="7" rx="1.5" stroke="#f05a24" stroke-width="1.5"/><rect class="sel-fill" x="4.5" y="72.5" width="7" height="7" rx="1.5" stroke="#f05a24" stroke-width="1.5"/><rect class="sel-fill" x="368.5" y="72.5" width="7" height="7" rx="1.5" stroke="#f05a24" stroke-width="1.5"/></g>
+<rect x="24" y="22.0" width="40" height="40" rx="10" fill="#1BA94C"/>
+<text x="44" y="42.0" text-anchor="middle" dominant-baseline="central" fill="#fff" font-size="13" font-weight="700">H</text>
+<text class="ink" x="78" y="39.0" font-size="15" font-weight="600">HackerRank</text>
+<text class="faint" x="78" y="57.0" font-size="12">krishshree2209</text>
+<rect class="frame" x="322.5" y="25.5" width="33" height="33" rx="8" style="stroke-opacity:1"/>
+<path class="stroke-ink" d="M334 47.0 L344 37.0 M336 37.0 H344 V45.0" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="on"><rect class="on-fill" x="322" y="25.0" width="34" height="34" rx="8"/>
+  <path d="M334 47.0 L344 37.0 M336 37.0 H344 V45.0" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="cur"><g transform="translate(345 47.0)"><path d="M0 0 L0 15 L4.2 11.1 L7.2 17.4 L9.8 16.2 L6.9 10.1 L12.4 9.8 Z" fill="#f05a24" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/></g></g>
 </svg>

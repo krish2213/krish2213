@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="156" viewBox="0 0 560 156" role="img" aria-label="Krishnapriya K">
+<title>Krishnapriya K</title>
+<style>
+  text { font-family: Poppins, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+  .bg { fill: #f5f4f0; }
+  .frame { fill: #fff; stroke: rgba(26,25,22,.14); }
+  .ink { fill: #1a1916; }
+  .soft { fill: #55534d; }
+  .faint { fill: #75726a; }
+  .tile { fill: #fff; stroke: rgba(26,25,22,.12); }
+  .dot { fill: rgba(26,25,22,.14); }
+  .chip { fill: #ecebe5; }
+  .stroke-ink { stroke: #1a1916; }
+  .sel-fill { fill: #fff; }
+  .note { fill: #fff1a8; }
+  .note-ink { fill: #4a4220; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #0d1117; }
+    .frame { fill: #161b22; stroke: #30363d; }
+    .ink { fill: #e6edf3; }
+    .soft { fill: #b7bdc6; }
+    .faint { fill: #8d96a0; }
+    .tile { fill: #f6f8fa; stroke: #30363d; }
+    .dot { fill: #30363d; }
+    .chip { fill: #21262d; }
+    .stroke-ink { stroke: #e6edf3; }
+    .sel-fill { fill: #161b22; }
+    .note { fill: #3b3415; }
+    .note-ink { fill: #f3e7a6; }
+  }
+
+  .sel { animation: sel 0.5s 0.2s both ease-out; }
+  .cur { animation: glide 1.1s 0.5s both cubic-bezier(.65,0,.35,1); }
+  @keyframes sel { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes glide { from { transform: translate(70px, 70px); opacity: 0; } 30% { opacity: 1; } to { transform: translate(0, 0); opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .sel, .cur { animation: none; } }
+</style>
+<defs><pattern id="d" width="16" height="16" patternUnits="userSpaceOnUse"><circle class="dot" cx="2" cy="2" r="1.1"/></pattern></defs>
+<rect class="bg" width="560" height="156" rx="14"/>
+<rect fill="url(#d)" width="560" height="156" rx="14"/>
+<text class="faint" x="30" y="32" font-size="12" font-weight="600" letter-spacing="1.4">FRAME · ABOUT</text>
+<text class="ink" x="48" y="102" font-size="48" font-weight="700" letter-spacing="-1.2">Krishnapriya K</text>
+<g class="sel"><rect x="30" y="44" width="440" height="82" fill="none" stroke="#f05a24" stroke-width="1.5"/><rect class="sel-fill" x="26.5" y="40.5" width="7" height="7" rx="1.5" stroke="#f05a24" stroke-width="1.5"/><rect class="sel-fill" x="466.5" y="40.5" width="7" height="7" rx="1.5" stroke="#f05a24" stroke-width="1.5"/><rect class="sel-fill" x="26.5" y="122.5" width="7" height="7" rx="1.5" stroke="#f05a24" stroke-width="1.5"/><rect class="sel-fill" x="466.5" y="122.5" width="7" height="7" rx="1.5" stroke="#f05a24" stroke-width="1.5"/></g>
+<g class="cur"><g transform="translate(464 87.0)"><path d="M0 0 L0 15 L4.2 11.1 L7.2 17.4 L9.8 16.2 L6.9 10.1 L12.4 9.8 Z" fill="#f05a24" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/>
+  <rect x="12" y="17" width="44" height="22" rx="11" fill="#f05a24"/>
+  <text x="34" y="32.5" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">You</text></g></g>
+</svg>
