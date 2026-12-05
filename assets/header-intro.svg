@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="764" height="186" viewBox="0 0 764 186" role="img" aria-label="Krishnapriya K: Software Engineer · AI-Driven Products">
+<title>Krishnapriya K: Software Engineer · AI-Driven Products</title>
+<style>
+  text { font-family: Poppins, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+  .bg { fill: #f5f4f0; }
+  .frame { fill: #fff; stroke: rgba(26,25,22,.14); }
+  .ink { fill: #1a1916; }
+  .soft { fill: #55534d; }
+  .faint { fill: #75726a; }
+  .tile { fill: #fff; stroke: rgba(26,25,22,.12); }
+  .dot { fill: rgba(26,25,22,.14); }
+  .chip { fill: #ecebe5; }
+  .stroke-ink { stroke: #1a1916; }
+  .sel-fill { fill: #fff; }
+  .note { fill: #fff1a8; }
+  .note-ink { fill: #4a4220; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #0d1117; }
+    .frame { fill: #161b22; stroke: #30363d; }
+    .ink { fill: #e6edf3; }
+    .soft { fill: #b7bdc6; }
+    .faint { fill: #8d96a0; }
+    .tile { fill: #f6f8fa; stroke: #30363d; }
+    .dot { fill: #30363d; }
+    .chip { fill: #21262d; }
+    .stroke-ink { stroke: #e6edf3; }
+    .sel-fill { fill: #161b22; }
+    .note { fill: #3b3415; }
+    .note-ink { fill: #f3e7a6; }
+  }
+
+  .sel { animation: sel 0.5s 0.2s both ease-out; }
+  @keyframes sel { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .sel { animation: none; } }
+</style>
+<defs><pattern id="d" width="16" height="16" patternUnits="userSpaceOnUse"><circle class="dot" cx="2" cy="2" r="1.1"/></pattern></defs>
+<rect class="bg" width="764" height="186" rx="14"/>
+<rect fill="url(#d)" width="764" height="186" rx="14"/>
+<text class="faint" x="194" y="30" font-size="12" font-weight="600" letter-spacing="1.4">FRAME · ABOUT</text>
+<text class="ink" x="210" y="95" font-size="42" font-weight="700" letter-spacing="-1">Krishnapriya K</text>
+<g class="sel"><rect x="194" y="42" width="376" height="76" fill="none" stroke="#f05a24" stroke-width="1.5"/><rect class="sel-fill" x="190.5" y="38.5" width="7" height="7" rx="1.5" stroke="#f05a24" stroke-width="1.5"/><rect class="sel-fill" x="566.5" y="38.5" width="7" height="7" rx="1.5" stroke="#f05a24" stroke-width="1.5"/><rect class="sel-fill" x="190.5" y="114.5" width="7" height="7" rx="1.5" stroke="#f05a24" stroke-width="1.5"/><rect class="sel-fill" x="566.5" y="114.5" width="7" height="7" rx="1.5" stroke="#f05a24" stroke-width="1.5"/></g>
+<text class="soft" x="382.0" y="156" text-anchor="middle" font-size="19" font-weight="500" letter-spacing=".2">Software Engineer · AI-Driven Products</text>
+</svg>

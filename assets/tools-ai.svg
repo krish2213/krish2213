@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="318" height="106" viewBox="0 0 318 106" role="img" aria-label="AI &amp; Agents: LangGraph, CrewAI, AutoGen, MCP, Gemini">
+<title>AI &amp; Agents: LangGraph, CrewAI, AutoGen, MCP, Gemini</title>
+<style>
+  text { font-family: Poppins, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+  .bg { fill: #f5f4f0; }
+  .frame { fill: #fff; stroke: rgba(26,25,22,.14); }
+  .ink { fill: #1a1916; }
+  .soft { fill: #55534d; }
+  .faint { fill: #75726a; }
+  .tile { fill: #fff; stroke: rgba(26,25,22,.12); }
+  .dot { fill: rgba(26,25,22,.14); }
+  .chip { fill: #ecebe5; }
+  .stroke-ink { stroke: #1a1916; }
+  .sel-fill { fill: #fff; }
+  .note { fill: #fff1a8; }
+  .note-ink { fill: #4a4220; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #0d1117; }
+    .frame { fill: #161b22; stroke: #30363d; }
+    .ink { fill: #e6edf3; }
+    .soft { fill: #b7bdc6; }
+    .faint { fill: #8d96a0; }
+    .tile { fill: #f6f8fa; stroke: #30363d; }
+    .dot { fill: #30363d; }
+    .chip { fill: #21262d; }
+    .stroke-ink { stroke: #e6edf3; }
+    .sel-fill { fill: #161b22; }
+    .note { fill: #3b3415; }
+    .note-ink { fill: #f3e7a6; }
+  }
+</style>
+<text class="faint" x="159.0" y="12" text-anchor="middle" font-size="10" font-weight="600" letter-spacing="1.2">AI &amp; AGENTS</text><rect class="tile" x="11.0" y="28" width="48" height="48" rx="12"/><image x="22.0" y="39" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMUMzQzNDIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TGFuZ0dyYXBoPC90aXRsZT48cGF0aCBkPSJNNSAxOUgxMEE1IDUgMCAxMTUgMTRaTTE5IDE0QTUgNSAwIDExMTQgMTlIMTlaTTEwIDVBNSA1IDAgMTA1IDEwVjVaTTE5IDVWMTBBNSA1IDAgMTAxNCA1WiIvPjwvc3ZnPg=="/><text class="soft" x="35.0" y="96" text-anchor="middle" font-size="11.5" font-weight="500">LangGraph</text><rect class="tile" x="73.0" y="28" width="48" height="48" rx="12"/><image x="84.0" y="39" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjRkY1QTUwIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+Q3Jld0FJPC90aXRsZT48cGF0aCBkPSJNMTIuNDgyLjE4QzcuMTYxIDEuMzE5IDEuNDc4IDkuMDY5IDEuNDI2IDE1LjM3MmMtLjA1MSA1LjUyNyAzLjEgOC42OCA4LjY4IDguNjI3IDYuNzE2LS4wNSAxNC4yNTktNi44NyAxMi4wOS0xMC45LS42NzItMS4yOTItMS4zOTYtMS4zNDQtMi42ODctLjIwNy0xLjYwMiAxLjM5NS0xLjY1NC4zMS0uMjA3LTIuODkzIDEuNzU3LTMuOTggMS43MDUtNS4zMjItLjMxLTcuNTQ0QzE3LjAzLjM4OCAxNC45NjItLjM4OCAxMi40ODIuMTgxWm01LjMyMiAyLjA2OGMyLjI3MyAyLjAxNSAyLjM3NiA0LjIzNi40NjUgOC40Mi0xLjM5NSAzLjEtMi4xNyAzLjUxNS0zLjgyNCAxLjg2LTEuMjQtMS4yNC0xLjM0My0zLjQ2LS4yNTgtNi4wNDQgMS4xMzctMi42MzUuOTgyLTMuMS0uNTY4LTEuNjUzLTMuNzIgMy4zNTgtNi40NTggOS43NjUtNS40MjQgMTIuNTAzLjQ2NCAxLjE4OS44MjUgMS4zOTUgMi43MzcgMS4zOTUgMi43OSAwIDYuMzAzLTEuNzA1IDcuOTU3LTMuOTI2IDEuNzU2LTIuMjc0IDIuNzktMi4yNzQgMi43OS0uMDUyIDAgMy44NzUtNi40NTkgOC42MjctMTEuNjI1IDguNjI3LTYuMjUxIDAtOS4zNTEtNC43NTItNy40OTEtMTEuNDcuODc4LTIuOTk1IDQuNDQzLTcuOTA0IDcuMDc3LTkuNjYgMy4yNTUtMi4xNyA1LjY4NC0yLjE3IDguMTY0IDB6Ii8+PC9zdmc+"/><text class="soft" x="97.0" y="96" text-anchor="middle" font-size="11.5" font-weight="500">CrewAI</text><rect class="tile" x="135.0" y="28" width="48" height="48" rx="12"/><text x="159.0" y="52" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700" fill="#7c5cff">AG</text><text class="soft" x="159.0" y="96" text-anchor="middle" font-size="11.5" font-weight="500">AutoGen</text><rect class="tile" x="197.0" y="28" width="48" height="48" rx="12"/><image x="208.0" y="39" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMDAwMDAwIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvdGl0bGU+PHBhdGggZD0iTTEzLjg1IDBhNC4xNiA0LjE2IDAgMCAwLTIuOTUgMS4yMTdMMS40NTYgMTAuNjZhLjgzNS44MzUgMCAwIDAgMCAxLjE4LjgzNS44MzUgMCAwIDAgMS4xOCAwbDkuNDQyLTkuNDQyYTIuNDkgMi40OSAwIDAgMSAzLjU0MSAwIDIuNDkgMi40OSAwIDAgMSAwIDMuNTQxTDguNTkgMTIuOTdsLS4xLjFhLjgzNS44MzUgMCAwIDAgMCAxLjE4LjgzNS44MzUgMCAwIDAgMS4xOCAwbC4xLS4wOTggNy4wMy03LjAzNGEyLjQ5IDIuNDkgMCAwIDEgMy41NDIgMGwuMDQ5LjA1YTIuNDkgMi40OSAwIDAgMSAwIDMuNTRsLTguNTQgOC41NGExLjk2IDEuOTYgMCAwIDAgMCAyLjc1NWwxLjc1MyAxLjc1M2EuODM1LjgzNSAwIDAgMCAxLjE4IDAgLjgzNS44MzUgMCAwIDAgMC0xLjE4bC0xLjc1My0xLjc1M2EuMjY2LjI2NiAwIDAgMSAwLS4zOTRsOC41NC04LjU0YTQuMTg1IDQuMTg1IDAgMCAwIDAtNS45bC0uMDUtLjA1YTQuMTYgNC4xNiAwIDAgMC0yLjk1LTEuMjE4Yy0uMiAwLS40MDEuMDItLjYuMDQ4YTQuMTcgNC4xNyAwIDAgMC0xLjE3LTMuNTUyQTQuMTYgNC4xNiAwIDAgMCAxMy44NSAwbTAgMy4zMzNhLjg0Ljg0IDAgMCAwLS41OS4yNDVMNi4yNzUgMTAuNTZhNC4xODYgNC4xODYgMCAwIDAgMCA1LjkwMiA0LjE4NiA0LjE4NiAwIDAgMCA1LjkwMiAwTDE5LjE2IDkuNDhhLjgzNS44MzUgMCAwIDAgMC0xLjE4LjgzNS44MzUgMCAwIDAtMS4xOCAwbC02Ljk4NSA2Ljk4NGEyLjQ5IDIuNDkgMCAwIDEtMy41NCAwIDIuNDkgMi40OSAwIDAgMSAwLTMuNTRsNi45ODMtNi45ODVhLjgzNS44MzUgMCAwIDAgMC0xLjE4Ljg0Ljg0IDAgMCAwLS41OS0uMjQ1Ii8+PC9zdmc+"/><text class="soft" x="221.0" y="96" text-anchor="middle" font-size="11.5" font-weight="500">MCP</text><rect class="tile" x="259.0" y="28" width="48" height="48" rx="12"/><image x="270.0" y="39" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjOEU3NUIyIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R29vZ2xlIEdlbWluaTwvdGl0bGU+PHBhdGggZD0iTTExLjA0IDE5LjMyUTEyIDIxLjUxIDEyIDI0cTAtMi40OS45My00LjY4Ljk2LTIuMTkgMi41OC0zLjgxdDMuODEtMi41NVEyMS41MSAxMiAyNCAxMnEtMi40OSAwLTQuNjgtLjkzYTEyLjMgMTIuMyAwIDAgMS0zLjgxLTIuNTggMTIuMyAxMi4zIDAgMCAxLTIuNTgtMy44MVExMiAyLjQ5IDEyIDBxMCAyLjQ5LS45NiA0LjY4LS45MyAyLjE5LTIuNTUgMy44MWExMi4zIDEyLjMgMCAwIDEtMy44MSAyLjU4UTIuNDkgMTIgMCAxMnEyLjQ5IDAgNC42OC45NiAyLjE5LjkzIDMuODEgMi41NXQyLjU1IDMuODEiLz48L3N2Zz4="/><text class="soft" x="283.0" y="96" text-anchor="middle" font-size="11.5" font-weight="500">Gemini</text>
+</svg>

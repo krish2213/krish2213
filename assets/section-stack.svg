@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="28" viewBox="0 0 320 28" role="img" aria-label="Stack">
+<title>Stack</title>
+<style>
+  text { font-family: Poppins, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+  .bg { fill: #f5f4f0; }
+  .frame { fill: #fff; stroke: rgba(26,25,22,.14); }
+  .ink { fill: #1a1916; }
+  .soft { fill: #55534d; }
+  .faint { fill: #75726a; }
+  .tile { fill: #fff; stroke: rgba(26,25,22,.12); }
+  .dot { fill: rgba(26,25,22,.14); }
+  .chip { fill: #ecebe5; }
+  .stroke-ink { stroke: #1a1916; }
+  .sel-fill { fill: #fff; }
+  .note { fill: #fff1a8; }
+  .note-ink { fill: #4a4220; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #0d1117; }
+    .frame { fill: #161b22; stroke: #30363d; }
+    .ink { fill: #e6edf3; }
+    .soft { fill: #b7bdc6; }
+    .faint { fill: #8d96a0; }
+    .tile { fill: #f6f8fa; stroke: #30363d; }
+    .dot { fill: #30363d; }
+    .chip { fill: #21262d; }
+    .stroke-ink { stroke: #e6edf3; }
+    .sel-fill { fill: #161b22; }
+    .note { fill: #3b3415; }
+    .note-ink { fill: #f3e7a6; }
+  }
+
+  .rule { stroke: rgba(26,25,22,.18); }
+  @media (prefers-color-scheme: dark) { .rule { stroke: #3d444d; } }
+</style>
+<line class="rule" x1="0" y1="14.5" x2="125.5" y2="14.5"/>
+<line class="rule" x1="194.5" y1="14.5" x2="320" y2="14.5"/>
+<text class="faint" x="160.0" y="18.5" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="2">STACK</text>
+</svg>

@@ -1,15 +1,21 @@
 <p align="center">
-  <img src="assets/banner.svg" width="764" alt="Krishnapriya K">
+  <img src="assets/header-intro.svg" width="764" alt="Krishnapriya K: Software Engineer · AI-Driven Products">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/krishnapriya-k-68a7b5254/"><img src="assets/link-linkedin.svg" height="36" alt="LinkedIn"></a>
-  <a href="https://www.hackerrank.com/krishshree2209"><img src="assets/link-hackerrank.svg" height="36" alt="HackerRank"></a>
-  <a href="https://www.leetcode.com/krish2213"><img src="assets/link-leetcode.svg" height="36" alt="LeetCode"></a>
-  <a href="https://auth.geeksforgeeks.org/user/krishshrtyam"><img src="assets/link-geeksforgeeks.svg" height="36" alt="GeeksforGeeks"></a>
+  <img src="assets/section-connect.svg" width="320" alt="Connect">
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/krishnapriya-k-68a7b5254/"><img src="assets/social-linkedin.svg" width="142" height="36" alt="LinkedIn"></a>
+  <a href="https://www.hackerrank.com/krishshree2209"><img src="assets/social-hackerrank.svg" width="159" height="36" alt="HackerRank"></a>
+  <a href="https://www.leetcode.com/krish2213"><img src="assets/social-leetcode.svg" width="142" height="36" alt="LeetCode"></a>
+  <a href="https://auth.geeksforgeeks.org/user/krishshrtyam"><img src="assets/social-geeksforgeeks.svg" width="183" height="36" alt="GeeksforGeeks"></a>
 </p>
 
 <p align="center">
-  <img src="assets/stack-ai.svg" width="318" alt="AI: LangGraph, CrewAI, AutoGen, MCP, Gemini">
-  <img src="assets/stack-eng.svg" width="442" alt="Engineering: Python, JavaScript, React, Node.js, FastAPI, PostgreSQL, Grafana">
+  <img src="assets/section-stack.svg" width="320" alt="Stack">
+</p>
+<p align="center">
+  <img src="assets/tools-ai.svg" width="318" alt="AI & Agents: LangGraph, CrewAI, AutoGen, MCP, Gemini"><br><br>
+  <img src="assets/tools-eng.svg" width="442" alt="Engineering: Python, JavaScript, React, Node.js, FastAPI, PostgreSQL, Grafana">
 </p>
