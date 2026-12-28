@@ -19,3 +19,15 @@
   <img src="assets/tools-ai-agents.svg" width="380" alt="AI & Agents: LangGraph, CrewAI, AutoGen, MCP, Gemini, ChromaDB"><br><br>
   <img src="assets/tools-eng.svg" width="442" alt="Engineering: Python, JavaScript, React, Node.js, FastAPI, PostgreSQL, Grafana">
 </p>
+## 📊 GitHub Stats
+
+<div align="center">
+
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=krish22133&theme=tokyonight&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=FF6B6B&currStreakLabel=A855F7" width="70%"/>
+
+</div>
+
+---
