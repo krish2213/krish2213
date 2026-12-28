@@ -19,7 +19,6 @@
   <img src="assets/tools-ai-agents.svg" width="380" alt="AI & Agents: LangGraph, CrewAI, AutoGen, MCP, Gemini, ChromaDB"><br><br>
   <img src="assets/tools-eng.svg" width="442" alt="Engineering: Python, JavaScript, React, Node.js, FastAPI, PostgreSQL, Grafana">
 </p>
-## 📊 GitHub Stats
 
 <div align="center">
 
