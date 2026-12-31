@@ -25,7 +25,7 @@
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=krish2213&theme=tokyonight&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=FF6B6B&currStreakLabel=A855F7&timezone=Asia/Kolkata&v=2" width="70%" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com/?user=krish2213&theme=tokyonight&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=FF6B6B&currStreakLabel=A855F7&timezone=Asia/Kolkata&v=3" width="70%" alt="GitHub streak"/>
 
 </div>
 
