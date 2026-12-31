@@ -25,7 +25,7 @@
 
 <br/>
 
-<img src="./profile/streak.svg" width="70%" alt="GitHub streak"/>
+<img src="./profile/streak.svg" width="764" alt="GitHub streak"/>
 
 </div>
 
